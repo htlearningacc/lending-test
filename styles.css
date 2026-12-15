@@ -1,0 +1,4 @@
+:root { font-family: system-ui, sans-serif; color: #1c1c1c; background: #fafafa; }
+body { margin: 0; }
+#app { max-width: 40rem; margin: 0 auto; padding: 1rem; }
+button { min-height: 3rem; min-width: 3rem; font-size: 1rem; }
